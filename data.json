@@ -1,16 +1,223 @@
 [
   {
     "id": 1,
-    "name": "iPhone 15",
-    "price": 1200,
-    "category": "Telefon",
-    "image": "https://example.com/image.jpg"
+    "title": "iPhone 15",
+    "price": 999,
+    "category": "smartphones",
+    "brand": "Apple",
+    "rating": 4.8,
+    "stock": 15,
+    "discount": {
+      "percent": 10
+    },
+    "seller": {
+      "name": "Tech Store",
+      "location": {
+        "city": "Toshkent"
+      }
+    }
   },
   {
     "id": 2,
-    "name": "MacBook Air",
-    "price": 1500,
-    "category": "Laptop",
-    "image": "https://example.com/image2.jpg"
+    "title": "Galaxy S24",
+    "price": 899,
+    "category": "smartphones",
+    "brand": "Samsung",
+    "rating": 4.7,
+    "stock": 22,
+    "seller": {
+      "name": "Mobile Shop"
+    }
+  },
+  {
+    "id": 3,
+    "title": "Redmi Note 13",
+    "price": 299,
+    "category": "smartphones",
+    "brand": "Xiaomi",
+    "rating": 4.5,
+    "stock": 40
+  },
+  {
+    "id": 4,
+    "title": "MacBook Air M3",
+    "price": 1299,
+    "category": "laptops",
+    "brand": "Apple",
+    "rating": 4.9,
+    "seller": {
+      "name": "Apple Store",
+      "location": {
+        "city": "Samarqand"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "title": "Acer Aspire 5",
+    "price": 749,
+    "category": "laptops",
+    "rating": 4.3,
+    "stock": 12
+  },
+  {
+    "id": 6,
+    "title": "Lenovo IdeaPad 3",
+    "price": 599,
+    "category": "laptops",
+    "brand": "Lenovo",
+    "rating": 4.2,
+    "discount": {
+      "percent": 15
+    }
+  },
+  {
+    "id": 7,
+    "title": "Sony WH-1000XM5",
+    "price": 399,
+    "category": "headphones",
+    "brand": "Sony",
+    "rating": 4.8,
+    "seller": {
+      "name": "Audio Center"
+    }
+  },
+  {
+    "id": 8,
+    "title": "AirPods Pro 2",
+    "price": 249,
+    "category": "headphones",
+    "brand": "Apple",
+    "stock": 18
+  },
+  {
+    "id": 9,
+    "title": "JBL Tune 770NC",
+    "price": 119,
+    "category": "headphones",
+    "brand": "JBL",
+    "rating": 4.4,
+    "discount": {
+      "percent": 8
+    },
+    "seller": {
+      "name": "Music House",
+      "location": {
+        "city": "Buxoro"
+      }
+    }
+  },
+  {
+    "id": 10,
+    "title": "Samsung 55 inch TV",
+    "price": 799,
+    "category": "televisions",
+    "brand": "Samsung",
+    "rating": 4.6,
+    "stock": 7
+  },
+  {
+    "id": 11,
+    "title": "LG OLED C3",
+    "price": 1499,
+    "category": "televisions",
+    "brand": "LG",
+    "rating": 4.9,
+    "seller": {
+      "name": "Smart TV Center"
+    }
+  },
+  {
+    "id": 12,
+    "title": "Xiaomi Smart TV",
+    "price": 499,
+    "category": "televisions",
+    "rating": 4.3,
+    "discount": {
+      "percent": 12
+    }
+  },
+  {
+    "id": 13,
+    "title": "Nike Air Max",
+    "price": 159,
+    "category": "shoes",
+    "brand": "Nike",
+    "rating": 4.7,
+    "seller": {
+      "name": "Sport Shop",
+      "location": {
+        "city": "Toshkent"
+      }
+    }
+  },
+  {
+    "id": 14,
+    "title": "Adidas Ultraboost",
+    "price": 179,
+    "category": "shoes",
+    "brand": "Adidas",
+    "stock": 25
+  },
+  {
+    "id": 15,
+    "title": "Puma Runner",
+    "price": 99,
+    "category": "shoes",
+    "rating": 4.2,
+    "discount": {
+      "percent": 20
+    }
+  },
+  {
+    "id": 16,
+    "title": "Canon EOS R10",
+    "price": 1099,
+    "category": "cameras",
+    "brand": "Canon",
+    "rating": 4.8,
+    "seller": {
+      "name": "Camera World"
+    }
+  },
+  {
+    "id": 17,
+    "title": "Sony Alpha A6400",
+    "price": 899,
+    "category": "cameras",
+    "brand": "Sony",
+    "stock": 9
+  },
+  {
+    "id": 18,
+    "title": "Logitech MX Master 3S",
+    "price": 99,
+    "category": "accessories",
+    "brand": "Logitech",
+    "rating": 4.9,
+    "seller": {
+      "name": "PC Store",
+      "location": {
+        "city": "Andijon"
+      }
+    }
+  },
+  {
+    "id": 19,
+    "title": "Redragon K552 Keyboard",
+    "price": 55,
+    "category": "accessories",
+    "rating": 4.5,
+    "discount": {
+      "percent": 5
+    }
+  },
+  {
+    "id": 20,
+    "title": "Xiaomi Power Bank",
+    "price": 35,
+    "category": "accessories",
+    "brand": "Xiaomi",
+    "stock": 50
   }
 ]
