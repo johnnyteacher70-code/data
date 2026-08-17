@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15",
+    "price": 1200,
+    "category": "Telefon",
+    "image": "https://example.com/image.jpg"
+  },
+  {
+    "id": 2,
+    "name": "MacBook Air",
+    "price": 1500,
+    "category": "Laptop",
+    "image": "https://example.com/image2.jpg"
+  }
+]
